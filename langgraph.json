@@ -1,0 +1,8 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "summarize_refine": "./summarize_refine/agent.py:graph"
+  },
+  "env": ".env"
+}
+

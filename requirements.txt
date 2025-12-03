@@ -1,0 +1,35 @@
+# Core LangChain/LangGraph dependencies
+langgraph>=0.2.0
+langchain>=0.3.0
+langchain-core>=0.3.0
+langchain-community>=0.3.0
+langchain-text-splitters>=0.3.0
+
+# LLM Provider SDKs (install the ones you need)
+langchain-openai>=0.2.0
+langchain-anthropic>=0.2.0
+langchain-google-genai>=2.0.0
+langchain-groq>=0.2.0
+langchain-ollama>=0.2.0
+
+# Document loaders
+pypdf>=4.0.0
+unstructured>=0.15.0
+python-docx>=1.0.0
+python-pptx>=0.6.0
+openpyxl>=3.1.0
+
+# Web loading and async utilities
+aiohttp>=3.9.0
+aiofiles>=23.0.0
+beautifulsoup4>=4.12.0
+
+# Optional: Firecrawl for better web scraping (requires API key)
+# firecrawl-py>=1.0.0
+
+# Pydantic for data validation
+pydantic>=2.0.0
+
+# Environment variables
+python-dotenv>=1.0.0
+
